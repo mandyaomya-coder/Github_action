@@ -9,7 +9,7 @@ jobs:
   # 1st job (give indentation)
   say-hello:
     # creates an ephermal container with ubantu running 
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
     # that ephermal container will have steps to execute, hence name those steps and use run: run has the command
     steps:
       - name: Say hello to everyone
