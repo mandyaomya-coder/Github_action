@@ -1,0 +1,16 @@
+# Workflow [no indentation require for naming the workflow]
+name: Hello
+# on tells when wrokflow will run
+on:
+  workflow_dispatch:
+# job tells what the workflow should do, there can be one or more than one job. hence we write jobs
+#jobs is an object so need identation 
+jobs:
+  # 1st job (give indentation)
+  say-hello:
+    # creates an ephermal container with ubantu running 
+    runs-on: ubantu-latest
+    # that ephermal container will have steps to execute, hence name those steps and use run: run has the command
+    steps:
+      - name: Say hello to everyone
+        run: echo "hello Dosto"
