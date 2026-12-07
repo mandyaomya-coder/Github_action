@@ -1,8 +1,9 @@
 # Goal : Build the image for DevBoard Fromtend and push to Docker Hub 
-name: Hello
+name: CI
 # on tells when wrokflow will run
-on:
-  workflow_dispatch:
+on: 
+  push:
+    branches: [main]
 jobs:
   code:
     runs-on: ubuntu-latest
